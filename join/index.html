@@ -640,6 +640,14 @@
       .apply-box { padding: 28px; }
       .site-nav a:not(.nav-cta) { display: none; }
     }
+    @media (max-width: 380px) {
+      .header-inner { gap: 8px; padding-inline: 16px; }
+      .brand { gap: 7px; }
+      .nav-cta { padding-inline: 10px; }
+      .apply-box { padding: 20px; grid-template-columns: minmax(0, 1fr); }
+      .apply-card { padding: 16px; }
+      .contact-email { overflow-wrap: anywhere; }
+    }
   </style>
 </head>
 <body>
