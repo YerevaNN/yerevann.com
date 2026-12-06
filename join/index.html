@@ -435,6 +435,28 @@
     }
     .adjacent-banner strong { color: var(--navy); }
 
+    .ecosystem-stack {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+    .ecosystem-box {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 9px;
+      overflow-wrap: anywhere;
+    }
+    .ecosystem-box h3 { margin: 0; color: var(--navy); }
+    .ecosystem-box p { max-width: none; }
+    .ecosystem-box ul {
+      margin: 0;
+      padding-inline-start: 1.25em;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .ecosystem-box li + li { margin-top: 5px; }
+    .ecosystem-box a { text-decoration: underline; text-underline-offset: 0.16em; }
+
     /* Ecosystem & Infrastructure */
     .infra-grid {
       display: grid;
@@ -829,72 +851,53 @@
           Yerevan brings university labs, robotics builders, and AI companies close together. We can discuss which resources fit your project and what access can be arranged.
         </p>
 
-        <div class="infra-grid">
-          <article class="infra-card">
-            <div class="infra-icon">GPU</div>
+        <div class="ecosystem-stack">
+          <article class="adjacent-banner ecosystem-box">
+            <h3>Cyber Fusion</h3>
+            <p>
+              Cyber Fusion builds the Ayg quadruped platform in Armenia. An Ayg Gen 1 is already at YerevaNN,
+              giving us a platform for testing research on a real robot. Cyber Fusion is also developing humanoids.
+            </p>
+          </article>
+
+          <article class="adjacent-banner ecosystem-box">
+            <h3>AUA robotics lab (being set up)</h3>
+            <p>
+              The American University of Armenia is setting up a robotics lab as part of ARPI. The planned
+              equipment includes two Franka robot arms, ground robots including quadrupeds, a flight space
+              with a 22-camera motion-tracking system, and on-site NVIDIA RTX and Jetson systems.
+              Researchers collaborating through ARPI can discuss access for their projects.
+            </p>
+            <a href="https://newsroom.aua.am/2026/11/23/aua-hosts-kickoff-event-physical-ai-armenia-program/" target="_blank" rel="noopener">About AUA&rsquo;s ARPI work &rarr;</a>
+          </article>
+
+          <article class="adjacent-banner ecosystem-box">
             <h3>Compute Infrastructure</h3>
-            <p>
-              Armenia has university and commercial compute infrastructure. Access and allocations depend on the project.
-            </p>
-            <ul class="tag-list">
-              <li>YSU Supercomputer</li>
-              <li>Firebird AI</li>
-              <li>Eleveight AI</li>
+            <p>The NeurIPS flyer lists 6,736 GPUs across three facilities in Armenia:</p>
+            <ul>
+              <li><strong>YSU Supercomputer:</strong> 72 NVIDIA H100s and 8 A100s for research.</li>
+              <li><strong><a href="https://eleveight.ai/" target="_blank" rel="noopener">Eleveight AI</a>:</strong> 512 NVIDIA B300s at launch. The company dedicates 20% of its compute capacity to eligible Armenian universities, research centres, and non-commercial initiatives.</li>
+              <li><strong><a href="https://firebird.ai/" target="_blank" rel="noopener">Firebird AI</a>:</strong> 6,144 NVIDIA B200s at its first Armenian facility, with further expansion announced.</li>
             </ul>
+            <p>These are facility totals, not quotas for a new lab. We can discuss what access can be arranged for your project.</p>
           </article>
 
-          <article class="infra-card">
-            <div class="infra-icon">BOT</div>
-            <h3>Robots &amp; Sensors</h3>
-            <p>
-              Explore research with local robotics builders working on quadrupeds, humanoids, and radar sensors.
-            </p>
-            <ul class="tag-list">
-              <li>Cyber Fusion (Quadrupeds &amp; Humanoids)</li>
-              <li>Agile ONE humanoids (upcoming)</li>
-              <li>Waveye (Radar)</li>
-            </ul>
-          </article>
-
-          <article class="infra-card">
-            <div class="infra-icon">LAB</div>
+          <article class="adjacent-banner ecosystem-box">
             <h3>Collaborative Research Ecosystem</h3>
             <p>
-              Plug into an interconnected network of robotics labs, bio/materials groups, and deep-tech teams.
-              Browse the <a href="https://arpi.arcs-ai.am/directory" target="_blank" rel="noopener"><strong>ARPI Ecosystem Directory</strong></a>
-              or read our <a href="/ai-ecosystem-2026">Armenia AI Ecosystem 2026 report</a>.
+              For sensing research, <a href="https://waveye.com/" target="_blank" rel="noopener">Waveye</a> develops
+              4D imaging radar for mobile robots and humanoids. Agile ONE is an upcoming humanoid platform
+              in the wider ecosystem.
             </p>
-            <ul class="tag-list">
-              <li>ARPI Center</li>
-              <li>CAST (RAU)</li>
-              <li>Metric AI Lab</li>
-              <li>Perceptron AI</li>
-              <li>ABI (Bioinformatics)</li>
-              <li>Deep Origin</li>
-              <li>YSU Materials Lab</li>
-              <li>ARCS.ai (ASOF)</li>
-            </ul>
+            <p>
+              Connect with ARPI, CAST at Russian-Armenian University, Metric AI Lab, Perceptron AI,
+              the Armenian Bioinformatics Institute, Deep Origin, YSU Materials Lab, and ARCS.ai.
+            </p>
+            <p>
+              <a href="https://arpi.arcs-ai.am/directory" target="_blank" rel="noopener">Browse the ARPI directory &rarr;</a>
+              &nbsp;&middot;&nbsp; <a href="/ai-ecosystem-2026">Read the Armenia AI Ecosystem report &rarr;</a>
+            </p>
           </article>
-        </div>
-
-        <div class="adjacent-banner" style="margin-top: 22px;">
-          <p>
-            <strong>AUA robotics lab (being set up):</strong> The American University of Armenia is setting up
-            a robotics lab as part of ARPI. The planned equipment includes two Franka robot arms, ground
-            robots including quadrupeds, a flight space with a 22-camera motion-tracking system, and
-            on-site NVIDIA RTX and Jetson systems for training and simulation. The lab is intended to be
-            accessible to researchers collaborating through ARPI; access can be discussed for each project.
-          </p>
-          <a class="btn btn-primary" href="https://newsroom.aua.am/2026/11/23/aua-hosts-kickoff-event-physical-ai-armenia-program/" target="_blank" rel="noopener">About AUA&rsquo;s ARPI work &rarr;</a>
-        </div>
-
-        <div class="adjacent-banner" style="margin-top: 22px;">
-          <p>
-            <strong>Explore Armenia's Robotics &amp; Physical AI Ecosystem:</strong> Browse labs, robotics companies,
-            and partners across Armenia in the live directory at
-            <a href="https://arpi.arcs-ai.am/directory" target="_blank" rel="noopener"><strong>arpi.arcs-ai.am/directory</strong></a>.
-          </p>
-          <a class="btn btn-primary" href="https://arpi.arcs-ai.am/directory" target="_blank" rel="noopener">Open ARPI Directory &rarr;</a>
         </div>
       </div>
     </section>
