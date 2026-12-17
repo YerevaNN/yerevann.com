@@ -45,9 +45,10 @@
       display: grid;
     }
     #partner .yvn-partners-lead {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 18px;
-      margin-bottom: 20px;
+      max-width: 780px;
+      margin: 0 auto 20px;
     }
     #partner .yvn-partners-grid {
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -97,9 +98,17 @@
       filter: grayscale(1) contrast(8);
       mix-blend-mode: multiply;
     }
+    #partner .yvn-partners-lead .yvn-partner-card {
+      box-sizing: border-box;
+      min-height: 178px;
+      padding: 20px;
+    }
+    #partner .yvn-partners-lead img {
+      max-height: 94px;
+    }
     #partner .yvn-partner-card .yvn-rev-rachel-logo {
       max-width: 82%;
-      max-height: 106px;
+      max-height: 122px;
     }
     #partner .yvn-partner-label {
       color: var(--yvn-partners-ink);
@@ -227,7 +236,8 @@
       #partner .yvn-partners-shell { padding: 38px 18px; }
       #partner .yvn-partners-title { font-size: 34px; }
       #partner .yvn-partners-intro { font-size: 16px; }
-      #partner .yvn-partners-lead,
+      #partner .yvn-partners-lead { gap: 14px; }
+      #partner .yvn-partners-lead .yvn-partner-card { min-height: 124px; padding: 12px; }
       #partner .yvn-partners-institution-grid { grid-template-columns: 1fr; }
       #partner .yvn-partners-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       #partner .yvn-compute-partners { margin: 26px 0 20px; }
@@ -246,10 +256,10 @@
       <p class="yvn-partners-intro">Our research grows through a network of universities, foundations, companies, and supporters.</p>
       <div class="yvn-partners-lead">
         <a class="yvn-partner-link" href="https://revandrachel.org/" target="_blank" rel="noreferrer"><span class="yvn-partner-card"><img class="yvn-rev-rachel-logo" src="/assets/rev-rachel-logo.webp" alt="R&amp;R Foundation"></span></a>
-        <a class="yvn-partner-link" href="https://www.jhmfoundation.org/" target="_blank" rel="noreferrer"><span class="yvn-partner-card"><img class="yvn-jhm-logo" src="/assets/jhm-foundation-logo.png" alt=""><span class="yvn-partner-label">JHM Foundation</span></span></a>
         <a class="yvn-partner-link" href="https://yahall.am/" target="_blank" rel="noreferrer"><span class="yvn-partner-card"><img src="/assets/yandex-logo.png" alt="Yandex Armenia"></span></a>
       </div>
       <div class="yvn-partners-grid">
+        <a class="yvn-partner-link" href="https://www.jhmfoundation.org/" target="_blank" rel="noreferrer"><span class="yvn-partner-card"><img class="yvn-jhm-logo" src="/assets/jhm-foundation-logo.png" alt=""><span class="yvn-partner-label">JHM Foundation</span></span></a>
         <a class="yvn-partner-link" href="https://sastic.org/" target="_blank" rel="noreferrer"><span class="yvn-partner-card"><img src="/assets/sastic-logo.png" alt="SASTIC"></span></a>
         <a class="yvn-partner-link" href="https://asof.am/" target="_blank" rel="noreferrer"><span class="yvn-partner-card"><img src="/assets/armenian-society-of-fellows-logo.png" alt="Armenian Society of Fellows"></span></a>
         <a class="yvn-partner-link" href="https://www.istc.am/" target="_blank" rel="noreferrer"><span class="yvn-partner-card"><img class="yvn-istc-logo" src="/assets/istc-foundation-logo.jpeg" alt="ISTC Foundation"></span></a>
