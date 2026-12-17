@@ -51,8 +51,18 @@
       margin: 0 auto 20px;
     }
     #partner .yvn-partners-grid {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(6, minmax(0, 1fr));
       gap: 14px;
+    }
+    #partner .yvn-partners-grid > .yvn-partner-link {
+      grid-column: span 2;
+    }
+    @media (min-width: 801px) {
+      /* When one card would be left over, center the last four in pairs. */
+      #partner .yvn-partners-grid > :nth-child(3n + 1):nth-last-child(4),
+      #partner .yvn-partners-grid > :nth-child(3n):nth-last-child(2) {
+        grid-column: 2 / span 2;
+      }
     }
     #partner .yvn-partner-link {
       display: flex;
@@ -239,7 +249,8 @@
       #partner .yvn-partners-lead { gap: 14px; }
       #partner .yvn-partners-lead .yvn-partner-card { min-height: 124px; padding: 12px; }
       #partner .yvn-partners-institution-grid { grid-template-columns: 1fr; }
-      #partner .yvn-partners-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      #partner .yvn-partners-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      #partner .yvn-partners-grid > :last-child:nth-child(odd) { grid-column: 2 / span 2; }
       #partner .yvn-compute-partners { margin: 26px 0 20px; }
       #partner .yvn-compute-partners-title { margin-bottom: 14px; font-size: 20px; }
       #partner .yvn-compute-partners-grid { grid-template-columns: 1fr; gap: 12px; }
